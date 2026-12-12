@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "Retaining Wall"
+  title: Retaining Wall
   structure:
     - type: space
       key: trellis
-      title: "Retaining Wall"
+      title: Retaining Wall
       path: guides
       default: true
       content:
